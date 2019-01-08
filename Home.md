@@ -11,7 +11,5 @@ Interface 紙でも度々特集されている。
 Ubuntu 上に開発環境を構築する。
 
 ## 参考URL
- * []()
- * []()
- * []()
+ * 本家[ESP-IDF Programming Guide](https://dl.espressif.com/doc/esp-idf/latest/get-started/index.html)
 
