@@ -1,1 +1,17 @@
-Welcome to the ESP-WROOM32 wiki!
+# ことの起こり
+WiFi と Bluetooth 付きマイコンで、大変安価。チップ単体で600円程度、開発ボードでも 1、600円で購入できる。
+ * [WiFiモジュール ESP-WROOM-32D](http://akizukidenshi.com/catalog/g/gM-13318/)
+ * [ESP32-DevKitC ESP-WROOM-32開発ボード](http://akizukidenshi.com/catalog/g/gM-11819/)
+
+Interface 紙でも度々特集されている。
+ * [Interface 2018年9月号](https://interface.cqpub.co.jp/magazine/201809/)
+ * [Interface 2018年11月号](https://interface.cqpub.co.jp/magazine/201811/)
+
+# 開発環境
+Ubuntu 上に開発環境を構築する。
+
+## 参考URL
+ * []()
+ * []()
+ * []()
+
