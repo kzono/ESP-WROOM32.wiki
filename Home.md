@@ -21,3 +21,4 @@ Ubuntu 上に開発環境を構築する。
  * [ESP32 とスピーカーをつないで音を出してみた](http://kghr.blog.fc2.com/blog-entry-126.html)
  * [ESP32(M5Stackも)にマイクとスピーカーを付けるだけでAlexaになっちゃうんだよ〜〜](https://togetter.com/li/1220337)
  * []()
+## Internet Radio
