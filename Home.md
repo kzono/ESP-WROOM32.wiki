@@ -13,3 +13,7 @@ Ubuntu 上に開発環境を構築する。
 ## 参考URL
  * 本家[ESP-IDF Programming Guide](https://dl.espressif.com/doc/esp-idf/latest/get-started/index.html)
 
+# 作りたいアプリケーション
+## bluetooth speaker
+ * [ESP32でBluetoothスピーカーを作ってみた (I2S編)](https://qiita.com/Tw_Mhage/items/7473d694a31ca6bd9592)
+ * [ESP32の内蔵DACを利用してBluetoothスピーカーとして動かしてみた](http://asukiaaa.blogspot.com/2018/08/esp32dacbluetooth.html)
