@@ -17,3 +17,7 @@ Ubuntu 上に開発環境を構築する。
 ## bluetooth speaker
  * [ESP32でBluetoothスピーカーを作ってみた (I2S編)](https://qiita.com/Tw_Mhage/items/7473d694a31ca6bd9592)
  * [ESP32の内蔵DACを利用してBluetoothスピーカーとして動かしてみた](http://asukiaaa.blogspot.com/2018/08/esp32dacbluetooth.html)
+ * [ESP32で外付け回路不要のオーディオ出力](https://makezine.jp/blog/2017/06/esp32_bt_speaker.html)
+ * ESP32 とスピーカーをつないで音を出してみた[](http://kghr.blog.fc2.com/blog-entry-126.html)
+ * [ESP32(M5Stackも)にマイクとスピーカーを付けるだけでAlexaになっちゃうんだよ〜〜](https://togetter.com/li/1220337)
+ * []()
