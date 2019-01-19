@@ -6,7 +6,8 @@ WiFi と Bluetooth 付きマイコンで、大変安価。チップ単体で600�
 Interface 紙でも度々特集されている。
  * [Interface 2018年9月号](https://interface.cqpub.co.jp/magazine/201809/)
  * [Interface 2018年11月号](https://interface.cqpub.co.jp/magazine/201811/)
-
+## pin配置
+[ESP32 DevkitCのピン配置](https://components101.com/microcontrollers/esp32-devkitc)
 # 開発環境
 Ubuntu 上に開発環境を構築する。
 
