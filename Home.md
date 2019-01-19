@@ -16,6 +16,14 @@ Ubuntu 上に開発環境を構築する。
 [platformIO IDE](https://platformio.org/platformio-ide/) も ESP32 に対応している。Visual Studio Code の extention として使える。
  * [PlatformIO IDE for VSCode でESP32のプログラム開発](https://kunsen.net/2018/07/28/post-618/)
 
+この記事のとおりにして、hello world なサンプルコードをビルドできた。感謝！
+ただし、 ESP32 DevkitC ボードに書き込もうとしたところ、 /dev/ttyUSB0 の permission denied なエラーになった。
+デバイスファイルに対してユーザが書き込み許可がないためのエラーなのでユーザを dialout グループに追加する。
+
+```
+$ sudo usermod -a -G dialout $(whoami)
+```
+
 # 作りたいアプリケーション
 ## bluetooth speaker
  * [ESP32でBluetoothスピーカーを作ってみた (I2S編)](https://qiita.com/Tw_Mhage/items/7473d694a31ca6bd9592)
