@@ -13,6 +13,9 @@ Ubuntu 上に開発環境を構築する。
 ## 参考URL
  * 本家[ESP-IDF Programming Guide](https://dl.espressif.com/doc/esp-idf/latest/get-started/index.html)
 
+[platform.io](https://platform.io/) も ESP32 に対応している。Visual Studio Code の extention として使える。
+ * [PlatformIO IDE for VSCode でESP32のプログラム開発](https://kunsen.net/2018/07/28/post-618/)
+
 # 作りたいアプリケーション
 ## bluetooth speaker
  * [ESP32でBluetoothスピーカーを作ってみた (I2S編)](https://qiita.com/Tw_Mhage/items/7473d694a31ca6bd9592)
